@@ -1,0 +1,3 @@
+#!/bin/bash
+cd /home/jackagent/paperM_jack
+exec /home/jackagent/.npm-global/bin/opencode run -m genspark-llm-proxy/claude-opus-5-5 --title "PaperM mult bridge jack" "You are running ON jack. Work directly in /home/jackagent/paperM_jack; do not ssh anywhere. Read BRIEF_MULT_BRIDGE.md, PaperM/DefsBridge.lean and PaperM/Mult.lean first. Two jobs: (1) new module PaperM/MultBridge.lean proving multP (mk K v hv) H = multAt v H (and the chain to intMult) - write incrementally at most 120 lines per tool call and compile after every two lemmas; (2) comment-only docstring truth-up in PaperM/Defs.lean (R3 is proved; name intersectionMult_eq_intMult), no code change. Add proved names to gate.sh REQUIRED, re-run bash gate.sh and bash tests/tamper.sh, write REPORT_MULT_BRIDGE.md."

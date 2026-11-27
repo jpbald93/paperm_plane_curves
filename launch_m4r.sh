@@ -1,0 +1,3 @@
+#!/bin/bash
+cd /home/jackagent/paperM_jack
+exec /home/jackagent/.npm-global/bin/opencode run -m genspark-llm-proxy/claude-opus-5-5 --title "PaperM M4R jack" "You are running ON jack. Work directly in /home/jackagent/paperM_jack; do not ssh anywhere. Read BRIEF_M4R.md and DESIGN_M4.md sections 2.1-2.4 and 4, then carry the job out end to end. Mult.lean, Graded.lean, Bridge.lean, Defs.lean and Noether.lean (M4, afbg/afbg_reduced/noetherCondAt_of_transversal all green) are on this machine. Write PaperM/Reduced.lean incrementally and update STATUS.md after each compiling lemma so a restart resumes from the files. Do not stop until the targets compile or you have recorded exactly why not."

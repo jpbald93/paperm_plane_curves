@@ -1,0 +1,21 @@
+1/6 sorry            REJECTED   [FAIL: forbidden token: PaperM/Noether.lean:113:  sorry]
+2/6 axiom            REJECTED   [FAIL: forbidden token: PaperM/Noether.lean:111:axiom cheat : False]
+3/6 native           REJECTED   [FAIL: forbidden token: PaperM/Noether.lean:123:  exact absurd h12 (by native_decide)]
+4/6 drophyp          REJECTED   [FAIL: build: error: PaperM/Reduced.lean:291:20: failed to synthesize instance of type class]
+5/6 weaken           REJECTED   [FAIL: build: error: PaperM/Bridge.lean:1135:6: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `bezout_p]
+6/6 rename           REJECTED   [FAIL: missing REQUIRED declaration(s): PaperM.cayleyBacharach_cubic_full ]
+deep deep-sorry       REJECTED   [FAIL: build: declaration uses 'sorry']
+deep deep-axiom       REJECTED   [FAIL: nonstandard axioms: PaperM.cheat ]
+deep deep-native      REJECTED   [FAIL: nonstandard axioms: PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1 ]
+real tree untouched (sha256 of PaperM/*.lean, PaperM.lean, gate.sh identical before/after)
+ok    sorry       rejected (exit 1): FAIL: forbidden token: PaperM/Noether.lean:113:  sorry
+ok    axiom       rejected (exit 1): FAIL: forbidden token: PaperM/Noether.lean:111:axiom cheat : False
+ok    native      rejected (exit 1): FAIL: forbidden token: PaperM/Noether.lean:123:  exact absurd h12 (by native_decide)
+ok    drophyp     rejected (exit 1): FAIL: build: error: PaperM/Reduced.lean:291:20: failed to synthesize instance of type class
+ok    weaken      rejected (exit 1): FAIL: build: error: PaperM/Bridge.lean:1135:6: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `bezout_plane hF0 h
+ok    rename      rejected (exit 1): FAIL: missing REQUIRED declaration(s): PaperM.cayleyBacharach_cubic_full 
+ok    deep-sorry  rejected (exit 1): FAIL: build: declaration uses 'sorry'
+ok    deep-axiom  rejected (exit 1): FAIL: nonstandard axioms: PaperM.cheat 
+ok    deep-native rejected (exit 1): FAIL: nonstandard axioms: PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1 
+ALL TAMPERING TESTS REJECTED
+PASS (6/6 defects rejected)

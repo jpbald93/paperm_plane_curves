@@ -1,0 +1,3 @@
+#!/bin/bash
+cd /home/jackagent/paperM_jack
+exec /home/jackagent/.npm-global/bin/opencode run -m genspark-llm-proxy/claude-opus-5-5 --title "PaperM M4 jack" "You are running ON jack. Work directly in /home/jackagent/paperM_jack; do not ssh anywhere. RESUME: an earlier run of this job proved the core theorem - PaperM/Noether.lean compiles with afbg, noether_afbg, mem_span_of_noether, exists_homog_cofactors and Steps A/B - then died while adding the S_mathfrak{p} form of T1; STATUS.md lists T1/T2/T4 as open. Read BRIEF_M4.md, DESIGN_M4.md section 1 and STATUS.md, then finish T1 (including the S_mathfrak{p} form), T2 and T4, keeping PaperM/Noether.lean compiling at every step and STATUS.md current. Do not stop until the targets compile or you have recorded exactly why not."

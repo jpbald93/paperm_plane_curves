@@ -1,0 +1,15 @@
+gate.sh 2026-11-27 13:01:49 UTC in /tmp/paperM_tamper_cTKRev/deep-sorry
+sources: PaperM.lean PaperM/Anchor.lean PaperM/Bridge.lean PaperM/CBFull.lean PaperM/CBGeneral.lean PaperM/Defs.lean PaperM/DefsBridge.lean PaperM/Graded.lean PaperM/Layer9Bridge.lean PaperM/Mult.lean PaperM/MultBridge.lean PaperM/Noether.lean PaperM/Reduced.lean 
+stage 0: no forbidden tokens
+--- lake build PaperM PaperM.Anchor PaperM.Bridge PaperM.CBFull PaperM.CBGeneral PaperM.DefsBridge PaperM.Defs PaperM.Graded PaperM.Layer9Bridge PaperM.MultBridge PaperM.Mult PaperM.Noether PaperM.Reduced  (exit 0)
+⚠ [8711/8719] Built PaperM.Noether (3.8s)
+warning: PaperM/Noether.lean:111:8: declaration uses `sorry`
+✔ [8712/8719] Built PaperM.CBFull (3.3s)
+✔ [8713/8719] Built PaperM.MultBridge (3.4s)
+✔ [8714/8719] Built PaperM.Reduced (3.7s)
+✔ [8715/8719] Built PaperM.DefsBridge (4.9s)
+✔ [8716/8719] Built PaperM.Layer9Bridge (2.7s)
+✔ [8717/8719] Built PaperM.Anchor (3.4s)
+✔ [8718/8719] Built PaperM (2.2s)
+Build completed successfully (8719 jobs).
+FAIL: build: declaration uses 'sorry'

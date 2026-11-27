@@ -1,0 +1,28 @@
+gate.sh 2026-11-27 13:01:19 UTC in /tmp/paperM_tamper_cTKRev/drophyp
+sources: PaperM.lean PaperM/Anchor.lean PaperM/Bridge.lean PaperM/CBFull.lean PaperM/CBGeneral.lean PaperM/Defs.lean PaperM/DefsBridge.lean PaperM/Graded.lean PaperM/Layer9Bridge.lean PaperM/Mult.lean PaperM/MultBridge.lean PaperM/Noether.lean PaperM/Reduced.lean 
+stage 0: no forbidden tokens
+--- lake build PaperM PaperM.Anchor PaperM.Bridge PaperM.CBFull PaperM.CBGeneral PaperM.DefsBridge PaperM.Defs PaperM.Graded PaperM.Layer9Bridge PaperM.MultBridge PaperM.Mult PaperM.Noether PaperM.Reduced  (exit 1)
+✖ [8715/8719] Building PaperM.Reduced (2.9s)
+trace: .> LEAN_PATH=/home/jackagent/gates/primitive-root-families/.lake/packages/Cli/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/batteries/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/Qq/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/aesop/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/importGraph/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/plausible/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/mathlib/.lake/build/lib/lean:/tmp/paperM_tamper_cTKRev/drophyp/.lake/build/lib/lean /home/jackagent/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean /tmp/paperM_tamper_cTKRev/drophyp/PaperM/Reduced.lean -o /tmp/paperM_tamper_cTKRev/drophyp/.lake/build/lib/lean/PaperM/Reduced.olean -i /tmp/paperM_tamper_cTKRev/drophyp/.lake/build/lib/lean/PaperM/Reduced.ilean -c /tmp/paperM_tamper_cTKRev/drophyp/.lake/build/ir/PaperM/Reduced.c --setup /tmp/paperM_tamper_cTKRev/drophyp/.lake/build/ir/PaperM/Reduced.setup.json --json
+error: PaperM/Reduced.lean:291:20: failed to synthesize instance of type class
+  IsAlgClosed K
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: PaperM/Reduced.lean:312:40: failed to synthesize instance of type class
+  IsAlgClosed K
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: PaperM/Reduced.lean:313:8: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+⊢ sorry
+warning: PaperM/Reduced.lean:388:0: automatically included section variable(s) unused in theorem `PaperM.not_isSeparator`:
+  [IsAlgClosed K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+error: Lean exited with code 1
+Some required targets logged failures:
+- PaperM.Reduced
+error: build failed
+FAIL: build: error: PaperM/Reduced.lean:291:20: failed to synthesize instance of type class

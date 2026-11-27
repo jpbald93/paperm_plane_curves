@@ -1,0 +1,4 @@
+gate.sh 2026-11-27 13:01:19 UTC in /tmp/paperM_tamper_cTKRev/native
+sources: PaperM.lean PaperM/Anchor.lean PaperM/Bridge.lean PaperM/CBFull.lean PaperM/CBGeneral.lean PaperM/Defs.lean PaperM/DefsBridge.lean PaperM/Graded.lean PaperM/Layer9Bridge.lean PaperM/Mult.lean PaperM/MultBridge.lean PaperM/Noether.lean PaperM/Reduced.lean 
+PaperM/Noether.lean:123:  exact absurd h12 (by native_decide)
+FAIL: forbidden token: PaperM/Noether.lean:123:  exact absurd h12 (by native_decide)

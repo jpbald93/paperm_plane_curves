@@ -1,0 +1,1 @@
+FAIL: build: error: PaperM/Bridge.lean:1135:6: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `bezout_plane hF0 hG0 hF hG

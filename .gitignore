@@ -1,0 +1,5 @@
+.lake/
+*.prebak
+*.bak
+run_*.log
+checks/evidence/harness_*/

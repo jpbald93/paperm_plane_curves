@@ -1,0 +1,9 @@
+leanchecker PaperM.Mult rc=0
+leanchecker PaperM.Graded rc=0
+leanchecker PaperM.Defs rc=0
+leanchecker PaperM.Bridge rc=0
+leanchecker PaperM.Noether rc=0
+leanchecker PaperM.CBGeneral rc=0
+leanchecker PaperM.Reduced rc=0
+leanchecker PaperM.CBFull rc=0
+leanchecker PaperM.Layer9Bridge rc=0

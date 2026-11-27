@@ -1,0 +1,146 @@
+gate.sh 2026-11-27 13:02:23 UTC in /tmp/paperM_tamper_cTKRev/deep-native
+sources: PaperM.lean PaperM/Anchor.lean PaperM/Bridge.lean PaperM/CBFull.lean PaperM/CBGeneral.lean PaperM/Defs.lean PaperM/DefsBridge.lean PaperM/Graded.lean PaperM/Layer9Bridge.lean PaperM/Mult.lean PaperM/MultBridge.lean PaperM/Noether.lean PaperM/Reduced.lean 
+stage 0: no forbidden tokens
+--- lake build PaperM PaperM.Anchor PaperM.Bridge PaperM.CBFull PaperM.CBGeneral PaperM.DefsBridge PaperM.Defs PaperM.Graded PaperM.Layer9Bridge PaperM.MultBridge PaperM.Mult PaperM.Noether PaperM.Reduced  (exit 0)
+✔ [8711/8719] Built PaperM.Noether (3.8s)
+✔ [8712/8719] Built PaperM.CBFull (3.4s)
+✔ [8713/8719] Built PaperM.MultBridge (3.4s)
+✔ [8714/8719] Built PaperM.Reduced (3.7s)
+✔ [8715/8719] Built PaperM.DefsBridge (4.0s)
+✔ [8716/8719] Built PaperM.Layer9Bridge (2.7s)
+✔ [8717/8719] Built PaperM.Anchor (3.4s)
+✔ [8718/8719] Built PaperM (2.2s)
+Build completed successfully (8719 jobs).
+--- lake env lean checks/AxiomsGate.lean (exit 0)
+'PaperM.intMult_chart_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.intMult_mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.multP_mul_multP_le_intMult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.bezout_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.cone_additivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.bezout_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.bezout_plane_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.local_piece_eq_intMult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.afbg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.noether_afbg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.mem_span_of_noether' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.afbg_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.afbg_reduced_statement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.afbg_of_multBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.mem_of_vanishes_and_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.cayleyBacharach_GP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.mem_span_of_cayleyBacharach_GP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.cayleyBacharach_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.cayleyBacharach_statement_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.mem_span_of_vanishes_off_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.exists_separator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.not_isSeparator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.imposesIndependentConditions_off_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.vanishingIdeal_eq_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.cayleyBacharach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.mem_span_of_cayleyBacharach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.cayleyBacharach_statement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.cayleyBacharach_via_GP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.cayleyBacharach_cubic_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.cayleyBacharach_GP_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.cayleyBacharach_GP_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.cayleyBacharach_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.cayleyBacharach_cubic_hind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.intMult_le_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.intMult_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.isectSet_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.finrank_affQ_eq_sum_intMult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.cone_additivity'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.intMult_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.one_le_intMult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.intMult_linForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.noetherCondAt_iff_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.imposesIndependentConditions_of_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.formsThrough_eq_idealPiece_of_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1]
+'PaperM.mem_span_of_two_linear_mul_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.vanishesOnIntersection_of_noether' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.intersectionMult_eq_intMult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.intersectionMult_eq_intMult_of_homog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.intersectionMult_eq_intMultAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.intersectionMult_eq_one_iff_intMult_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.sum_intersectionMult_eq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.flat_phiP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.intersectionMult_eq_one_of_meetInDistinctPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.intersectionMult_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.multP_mk_eq_multAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.multP_eq_multAt_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.multAt_eq_ord0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.mem_pointIdeal_pow_iff_transl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.multAt_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.multAt_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.multP_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.le_multAt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.multAt_le_intMult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.multAt_le_intMult_linForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperM.intMult_eq_zero_of_eval_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+FAIL: nonstandard axioms: PaperM.isUnit_of_dvd_X1_X2._native.native_decide.ax_1_1 

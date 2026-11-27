@@ -1,0 +1,3 @@
+#!/bin/bash
+cd /home/jackagent/paperM_jack
+exec /home/jackagent/.npm-global/bin/opencode run -m genspark-llm-proxy/claude-opus-5-5 --title "PaperM Defs bridge jack" "You are running ON jack. Work directly in /home/jackagent/paperM_jack; do not ssh anywhere. Read BRIEF_DEFS_BRIDGE.md, PaperM/Defs.lean lines 38-105 and PaperM/Mult.lean first, then prove the bridge in a new module PaperM/DefsBridge.lean. Write incrementally (header + first lemma, then one append per lemma, at most 120 lines per tool call); compile with lake env lean after every two lemmas. Add the new names to gate.sh REQUIRED, re-run bash gate.sh and bash tests/tamper.sh, and write REPORT_DEFS_BRIDGE.md. Do not edit existing proof files except one import line in PaperM.lean."

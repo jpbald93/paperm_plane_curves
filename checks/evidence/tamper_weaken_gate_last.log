@@ -1,0 +1,21 @@
+gate.sh 2026-11-27 13:01:25 UTC in /tmp/paperM_tamper_cTKRev/weaken
+sources: PaperM.lean PaperM/Anchor.lean PaperM/Bridge.lean PaperM/CBFull.lean PaperM/CBGeneral.lean PaperM/Defs.lean PaperM/DefsBridge.lean PaperM/Graded.lean PaperM/Layer9Bridge.lean PaperM/Mult.lean PaperM/MultBridge.lean PaperM/Noether.lean PaperM/Reduced.lean 
+stage 0: no forbidden tokens
+--- lake build PaperM PaperM.Anchor PaperM.Bridge PaperM.CBFull PaperM.CBGeneral PaperM.DefsBridge PaperM.Defs PaperM.Graded PaperM.Layer9Bridge PaperM.MultBridge PaperM.Mult PaperM.Noether PaperM.Reduced  (exit 1)
+✖ [8710/8719] Building PaperM.Bridge (7.9s)
+trace: .> LEAN_PATH=/home/jackagent/gates/primitive-root-families/.lake/packages/Cli/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/batteries/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/Qq/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/aesop/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/importGraph/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/plausible/.lake/build/lib/lean:/home/jackagent/gates/primitive-root-families/.lake/packages/mathlib/.lake/build/lib/lean:/tmp/paperM_tamper_cTKRev/weaken/.lake/build/lib/lean /home/jackagent/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean /tmp/paperM_tamper_cTKRev/weaken/PaperM/Bridge.lean -o /tmp/paperM_tamper_cTKRev/weaken/.lake/build/lib/lean/PaperM/Bridge.olean -i /tmp/paperM_tamper_cTKRev/weaken/.lake/build/lib/lean/PaperM/Bridge.ilean -c /tmp/paperM_tamper_cTKRev/weaken/.lake/build/ir/PaperM/Bridge.c --setup /tmp/paperM_tamper_cTKRev/weaken/.lake/build/ir/PaperM/Bridge.setup.json --json
+error: PaperM/Bridge.lean:1135:6: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `bezout_plane hF0 hG0 hF hG
+  hFG` is a proof of
+  ∑ P ∈ ⋯.toFinset, (intMult P F G).toNat ≤ m * n
+error: PaperM/Bridge.lean:1145:6: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `bezout_plane hF0 hG0 hF hG
+  hFG` is a proof of
+  ∑ P ∈ ⋯.toFinset, (intMult P F G).toNat ≤ m * n
+error: PaperM/Bridge.lean:1165:8: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `hB` is a proof of
+  ∑ P ∈ ⋯.toFinset, (intMult P F G).toNat ≤ m * n
+error: PaperM/Bridge.lean:1173:13: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `hB` is a proof of
+  ∑ P ∈ ⋯.toFinset, (intMult P F G).toNat ≤ m * n
+error: Lean exited with code 1
+Some required targets logged failures:
+- PaperM.Bridge
+error: build failed
+FAIL: build: error: PaperM/Bridge.lean:1135:6: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `bezout_plane hF0 hG0 hF hG
