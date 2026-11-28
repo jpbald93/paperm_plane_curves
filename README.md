@@ -53,8 +53,11 @@ Max Noether's AF+BG theorem and Bézout with multiplicities were formalised inde
 in `FormalCommons/plane-curves` (PRs #315, #306, #275). The claimed contribution here is the omitted-point
 step for arbitrary degrees and the formalisation of this route, not priority for AF+BG.
 
-## Verification reports
+## Paper and supporting material
 
-Available in the Zenodo deposit of the paper, and in the deposit bundle: two independent referee passes, the
-prior-art search, the bridge audit, the fresh-clone receipts for two machines, and the adversarial
-verification of the counterexample.
+The paper and its supporting material — the verification record (per-layer results, the two-machine
+receipts, the bridge and restatement audits, the prior-art search, the review rounds) and the check
+programs — are in the `PaperM` folder of
+<https://github.com/jpbald93/LEAN-verification>. The paper itself is `preprint/` in that folder.
+
+The code is released under the Apache License 2.0 (see `LICENSE`).
