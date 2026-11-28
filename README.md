@@ -1,6 +1,6 @@
 # Paper M — Plane curves: Bézout, Max Noether (AF+BG), Cayley–Bacharach
 
-Lean 4 / Mathlib formalisation supporting **Paper M** (draft v0.3.4).
+Lean 4 / Mathlib formalisation supporting **Paper M** (draft v0.3.5).
 
 ## What is proved
 
@@ -55,6 +55,6 @@ step for arbitrary degrees and the formalisation of this route, not priority for
 
 ## Verification reports
 
-Available on request, and in the Zenodo deposit of the paper: two independent referee passes, the
+Available in the Zenodo deposit of the paper, and in the deposit bundle: two independent referee passes, the
 prior-art search, the bridge audit, the fresh-clone receipts for two machines, and the adversarial
 verification of the counterexample.
