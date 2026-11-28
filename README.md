@@ -1,6 +1,6 @@
 # Paper M — Plane curves: Bézout, Max Noether (AF+BG), Cayley–Bacharach
 
-Lean 4 / Mathlib formalisation supporting **Paper M** (draft v0.3.5).
+Lean 4 / Mathlib formalisation supporting **Paper M**, final version 1.0 (2026-11-28).
 
 ## What is proved
 
